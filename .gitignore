@@ -1,0 +1,21 @@
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Temporary demo output
+data/demo_query_fingerprint.png
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

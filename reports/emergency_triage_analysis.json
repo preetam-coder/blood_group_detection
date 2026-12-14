@@ -1,0 +1,70 @@
+{
+  "test_samples": 256,
+  "recommended_threshold": 0.65,
+  "threshold_sweep": [
+    {
+      "confidence_threshold": 0.3,
+      "rapid_triage_coverage": 0.9766,
+      "gated_accuracy": 0.676,
+      "gated_mismatch_rate": 0.216,
+      "overall_protocol_mismatch_rate": 0.2109,
+      "fallback_to_serology_or_oneg_rate": 0.0234
+    },
+    {
+      "confidence_threshold": 0.4,
+      "rapid_triage_coverage": 0.8828,
+      "gated_accuracy": 0.7124,
+      "gated_mismatch_rate": 0.1814,
+      "overall_protocol_mismatch_rate": 0.1602,
+      "fallback_to_serology_or_oneg_rate": 0.1172
+    },
+    {
+      "confidence_threshold": 0.5,
+      "rapid_triage_coverage": 0.6953,
+      "gated_accuracy": 0.7416,
+      "gated_mismatch_rate": 0.1404,
+      "overall_protocol_mismatch_rate": 0.0977,
+      "fallback_to_serology_or_oneg_rate": 0.3047
+    },
+    {
+      "confidence_threshold": 0.6,
+      "rapid_triage_coverage": 0.4688,
+      "gated_accuracy": 0.775,
+      "gated_mismatch_rate": 0.1083,
+      "overall_protocol_mismatch_rate": 0.0508,
+      "fallback_to_serology_or_oneg_rate": 0.5312
+    },
+    {
+      "confidence_threshold": 0.65,
+      "rapid_triage_coverage": 0.3828,
+      "gated_accuracy": 0.8265,
+      "gated_mismatch_rate": 0.0714,
+      "overall_protocol_mismatch_rate": 0.0273,
+      "fallback_to_serology_or_oneg_rate": 0.6172
+    },
+    {
+      "confidence_threshold": 0.7,
+      "rapid_triage_coverage": 0.3203,
+      "gated_accuracy": 0.8415,
+      "gated_mismatch_rate": 0.061,
+      "overall_protocol_mismatch_rate": 0.0195,
+      "fallback_to_serology_or_oneg_rate": 0.6797
+    },
+    {
+      "confidence_threshold": 0.75,
+      "rapid_triage_coverage": 0.2578,
+      "gated_accuracy": 0.8788,
+      "gated_mismatch_rate": 0.0455,
+      "overall_protocol_mismatch_rate": 0.0117,
+      "fallback_to_serology_or_oneg_rate": 0.7422
+    },
+    {
+      "confidence_threshold": 0.8,
+      "rapid_triage_coverage": 0.1914,
+      "gated_accuracy": 0.898,
+      "gated_mismatch_rate": 0.0204,
+      "overall_protocol_mismatch_rate": 0.0039,
+      "fallback_to_serology_or_oneg_rate": 0.8086
+    }
+  ]
+}
